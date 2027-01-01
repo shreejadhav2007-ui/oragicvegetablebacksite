@@ -5,7 +5,7 @@ const bcrypt = require("bcryptjs");
 const mongoose = require("mongoose");
 
 // IMPORTANT: Import User Model
-const User = require("../models/user");
+const User = require("../models/User");
 
 console.log("AUTH ROUTES FILE LOADED");
 

@@ -1,6 +1,6 @@
 const express = require("express");
 const router = express.Router();
-const orderController = require("../controllers/ordercontroller");
+const orderController = require("../controllers/orderController");
 
 // PLACE ORDER
 router.post("/place", orderController.placeOrder);
